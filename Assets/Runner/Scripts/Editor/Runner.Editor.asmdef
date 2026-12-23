@@ -1,0 +1,7 @@
+{
+    "name": "Runner.Editor",
+    "rootNamespace": "Runner.EditorTools",
+    "references": ["Runner.Core", "Runner.Game", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

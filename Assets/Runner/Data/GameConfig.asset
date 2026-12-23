@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb30315fe7118b7479630d68bea93f05, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Runner.Game::Runner.Game.GameConfig
+  jump:
+    Height: 2.5
+    TimeToApex: 0.36
+    FallMultiplier: 1.35
+    ReleaseCut: 0.45
+    CoyoteTime: 0.08
+    BufferTime: 0.12
+  speed:
+    Start: 7
+    Max: 13
+    DistanceToMax: 900
+  spawnAhead: 28
+  keepBehind: 12
+  intro:
+    Name: Intro
+    Length: 24
+    MinSpeed: 0
+    Gaps: []
+    Blocks: []
+    Spikes: []
+    Crystals: []
+  chunks:
+  - Name: First spike
+    Length: 20
+    MinSpeed: 0
+    Gaps: []
+    Blocks: []
+    Spikes:
+    - X: 9
+      Count: 1
+    Crystals:
+    - X: 6.8500004
+      Y: 1.1999999
+    - X: 8.1
+      Y: 2.25
+    - X: 9.35
+      Y: 2.6
+    - X: 10.6
+      Y: 2.25
+    - X: 11.85
+      Y: 1.1999999
+  - Name: Small gap
+    Length: 20
+    MinSpeed: 0
+    Gaps:
+    - X: 9
+      Width: 2.4
+    Blocks: []
+    Spikes: []
+    Crystals:
+    - X: 7.7
+      Y: 1.4
+    - X: 8.95
+      Y: 2.45
+    - X: 10.2
+      Y: 2.8
+    - X: 11.45
+      Y: 2.45
+    - X: 12.7
+      Y: 1.4
+  - Name: Ledge
+    Length: 24
+    MinSpeed: 0
+    Gaps: []
+    Blocks:
+    - X: 8
+      Width: 7
+      Height: 1.1
+    Spikes: []
+    Crystals:
+    - X: 9.5
+      Y: 1.9
+    - X: 10.5
+      Y: 1.9
+    - X: 11.5
+      Y: 1.9
+    - X: 12.5
+      Y: 1.9
+    - X: 13.5
+      Y: 1.9
+  - Name: Two spikes
+    Length: 32
+    MinSpeed: 0
+    Gaps: []
+    Blocks: []
+    Spikes:
+    - X: 8
+      Count: 1
+    - X: 21
+      Count: 1
+    Crystals:
+    - X: 12.5
+      Y: 0.7
+    - X: 13.5
+      Y: 0.7
+    - X: 14.5
+      Y: 0.7
+    - X: 15.5
+      Y: 0.7
+    - X: 16.5
+      Y: 0.7
+  - Name: Gap then spikes
+    Length: 34
+    MinSpeed: 8
+    Gaps:
+    - X: 8
+      Width: 3
+    Blocks: []
+    Spikes:
+    - X: 22
+      Count: 2
+    Crystals:
+    - X: 20.2
+      Y: 1.5000001
+    - X: 21.45
+      Y: 2.5500002
+    - X: 22.7
+      Y: 2.9
+    - X: 23.95
+      Y: 2.5500002
+    - X: 25.2
+      Y: 1.5000001
+  - Name: Stairs
+    Length: 34
+    MinSpeed: 8
+    Gaps: []
+    Blocks:
+    - X: 8
+      Width: 7
+      Height: 1.1
+    - X: 15
+      Width: 7
+      Height: 2.1
+    Spikes: []
+    Crystals:
+    - X: 16.5
+      Y: 2.9
+    - X: 17.5
+      Y: 2.9
+    - X: 18.5
+      Y: 2.9
+    - X: 19.5
+      Y: 2.9
+    - X: 20.5
+      Y: 2.9
+  - Name: Ledge over spikes
+    Length: 34
+    MinSpeed: 9
+    Gaps: []
+    Blocks:
+    - X: 8
+      Width: 6
+      Height: 1.2
+    Spikes:
+    - X: 14
+      Count: 3
+    Crystals:
+    - X: 13.5
+      Y: 2
+    - X: 14.75
+      Y: 3.0500002
+    - X: 16
+      Y: 3.4
+    - X: 17.25
+      Y: 3.0500002
+    - X: 18.5
+      Y: 2
+  - Name: Broken bridge
+    Length: 40
+    MinSpeed: 9.5
+    Gaps:
+    - X: 8
+      Width: 3
+    - X: 22
+      Width: 3
+    Blocks: []
+    Spikes: []
+    Crystals:
+    - X: 13
+      Y: 0.7
+    - X: 14
+      Y: 0.7
+    - X: 15
+      Y: 0.7
+    - X: 16
+      Y: 0.7
+    - X: 17
+      Y: 0.7
+    - X: 18
+      Y: 0.7
+  - Name: Spike rhythm
+    Length: 46
+    MinSpeed: 10
+    Gaps: []
+    Blocks: []
+    Spikes:
+    - X: 8
+      Count: 2
+    - X: 20
+      Count: 2
+    - X: 32
+      Count: 2
+    Crystals:
+    - X: 30.2
+      Y: 1.5000001
+    - X: 31.45
+      Y: 2.5500002
+    - X: 32.7
+      Y: 2.9
+    - X: 33.95
+      Y: 2.5500002
+    - X: 35.2
+      Y: 1.5000001
+  - Name: Long jump
+    Length: 40
+    MinSpeed: 10.5
+    Gaps:
+    - X: 9
+      Width: 4.6
+    Blocks: []
+    Spikes:
+    - X: 25
+      Count: 3
+    Crystals:
+    - X: 8.3
+      Y: 1.6
+    - X: 9.8
+      Y: 2.65
+    - X: 11.3
+      Y: 3
+    - X: 12.8
+      Y: 2.65
+    - X: 14.3
+      Y: 1.6

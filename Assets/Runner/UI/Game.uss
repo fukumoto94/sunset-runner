@@ -1,0 +1,20 @@
+.fill { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.hud { flex-direction: row; align-items: center; height: 96px; padding: 0 32px; color: rgb(29, 10, 34); }
+.score { font-size: 56px; -unity-font-style: bold; margin: 0 28px 0 0; padding: 0; }
+.crystal-icon { width: 28px; height: 36px; margin-right: 10px; background-image: url("../Art/crystal.png"); -unity-background-scale-mode: scale-to-fit; }
+.crystals { font-size: 36px; -unity-font-style: bold; margin: 0; padding: 0; }
+.spacer { flex-grow: 1; }
+.pause { flex-direction: row; justify-content: center; align-items: center; width: 72px; height: 72px; margin: 0; padding: 0; border-width: 0; border-radius: 36px; background-color: rgb(29, 10, 34); }
+.pause:active { background-color: rgb(74, 24, 69); }
+.pause-bar { width: 8px; height: 26px; margin: 0 4px; border-radius: 2px; background-color: rgb(255, 198, 163); }
+.panel { justify-content: center; align-items: center; }
+.card { align-items: center; min-width: 520px; padding: 32px 48px 20px; border-radius: 24px; background-color: rgba(29, 10, 34, 0.93); color: rgb(251, 238, 240); }
+.title { font-size: 52px; -unity-font-style: bold; margin: 0; padding: 0; color: rgb(255, 198, 163); }
+.result { font-size: 26px; margin: 12px 0 0; padding: 0; }
+.big-number { font-size: 88px; -unity-font-style: bold; margin: 0; color: rgb(75, 227, 224); }
+.detail { font-size: 24px; margin: 8px 0 0; padding: 0; color: rgb(217, 191, 211); -unity-text-align: middle-center; }
+.action { min-width: 300px; height: 80px; margin: 24px 0 0; padding: 0 40px; border-width: 0; border-radius: 40px; font-size: 32px; -unity-font-style: bold; background-color: rgb(255, 111, 82); color: rgb(29, 10, 34); }
+.action:hover { background-color: rgb(255, 143, 118); }
+.action:active { background-color: rgb(255, 198, 163); }
+.sound { height: 56px; margin: 6px 0 0; padding: 0 24px; border-width: 0; background-color: rgba(0, 0, 0, 0); font-size: 22px; color: rgb(217, 191, 211); }
+.sound:active { color: rgb(255, 255, 255); }

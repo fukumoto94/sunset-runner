@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Game.uss" />
+    <ui:VisualElement name="tap-area" class="fill" />
+    <ui:VisualElement name="safe-area" class="fill" picking-mode="Ignore">
+        <ui:VisualElement name="hud" class="hud" picking-mode="Ignore">
+            <ui:Label name="score" class="score" picking-mode="Ignore" text="0" />
+            <ui:VisualElement class="crystal-icon" picking-mode="Ignore" />
+            <ui:Label name="crystals" class="crystals" picking-mode="Ignore" text="0" />
+            <ui:VisualElement class="spacer" picking-mode="Ignore" />
+            <ui:Button name="pause" class="pause">
+                <ui:VisualElement class="pause-bar" picking-mode="Ignore" />
+                <ui:VisualElement class="pause-bar" picking-mode="Ignore" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="panel" class="fill panel">
+            <ui:VisualElement class="card">
+                <ui:Label name="title" class="title" />
+                <ui:Label name="result" class="result" />
+                <ui:Label name="detail" class="detail" />
+                <ui:Button name="action" class="action" />
+                <ui:Button name="sound" class="sound" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
